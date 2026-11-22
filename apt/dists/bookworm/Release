@@ -2,12 +2,12 @@ Origin: freePanel
 Label: freePanel
 Suite: bookworm
 Codename: bookworm
-Date: Sun, 15 Nov 2026 19:55:11 UTC
+Date: Sun, 22 Nov 2026 15:45:11 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Debian 12
 Acquire-By-Hash: no
 SHA256:
- 21580393ade9e90f914eb2a7b84d5d2ad17fe197bcbd0207c35e8797ec4af37e 64298 main/binary-amd64/Packages
- e82cf0c9692375e0e3dc13b2f99af7ed19d7cfd144e1fc021005d276b8cf1b57 17419 main/binary-amd64/Packages.gz
+ 7482e5c94bf51e4d1f60cc96370674ddb15a5b2559b8d6ded70a50ec34ea4c11 80792 main/binary-amd64/Packages
+ e208dbb2e76763d77ce186bbad55ca2dfd633cafb82af1b2d71a69b2e9f69e8a 21338 main/binary-amd64/Packages.gz
  c5cdfb272f40bd02e971137fe0753a91d3364e66e8fba0cbe79fa93b4558582c 89 main/binary-amd64/Release
