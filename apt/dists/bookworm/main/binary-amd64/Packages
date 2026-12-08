@@ -1629,3 +1629,21 @@ SHA256: a22a4171e68fa5206a882626d6549397e0115b869457aff8f95d168a15fa8b5d
 Description: CalDAV and CardDAV server (freePanel's build)
  Radicale 3.9.1 with the pure-Python libraries it imports when freePanel
  sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), libpass (1.9.4), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).
+
+Package: radicale
+Version: 3.9.3-1+fp1~deb12
+Architecture: all
+Maintainer: freePanel <support@atlantishosting.net>
+Depends: python3 (>= 3.11), python3 (<< 3.12), python3-bcrypt, adduser
+Conflicts: python3-radicale
+Replaces: python3-radicale
+Section: net
+Priority: optional
+Homepage: https://radicale.org/
+Filename: pool/bookworm/main/radicale/radicale_3.9.3-1+fp1~deb12_all.deb
+Size: 1397404
+MD5sum: fad29ae8bdcc0abd49e1bc61496edc9e
+SHA256: d555703fe859ca703e3e10a550955cbaefc107f22df1b6ebd9716f84bab949a1
+Description: CalDAV and CardDAV server (freePanel's build)
+ Radicale 3.9.3 with the pure-Python libraries it imports when freePanel
+ sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), passlib (1.9.6), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).

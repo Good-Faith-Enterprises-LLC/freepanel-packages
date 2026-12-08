@@ -52,6 +52,24 @@ MD5sum: 16cda49d74beb70a5f02dbb8669f0b6f
 SHA256: 46c94ca1f2fb98b23c56566b851bd18fd22141fb7a9860bbb73ed7f007232953
 Description: debug symbols for apache2-bin
 
+Package: apache2-bin-dbgsym
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6167
+Depends: apache2-bin (= 2.4.66-2ubuntu2.9+fp7)
+Section: debug
+Priority: optional
+Auto-Built-Package: debug-symbols
+Build-Ids: 00048825c7d3b592ee62f5a369dc40b4a4fa3f93 0242c9549a723d0d85d762059f78f212b8efe5e9 038e71ecb49e16caa0e719eefe7f7b1f3578b62c 0471a10293767af4e8fbb76b12fad37b8eccf695 07dc04e42aa71edc24dd36347a1531cbdef09436 0aa8db710032c7c6242c34bee343cf966dc20ced 0ae81216de77c1cf70c8e19a9282fa943a21110b 0b5fcecbad913892dad90c63ccf3ddcfe83fd2c8 0b823f2ba54542b4e4b0b08319e5bf50e2210b76 11e5db99b54c14d17511da0e980dfcd8a7084a78 12673847df98ed1312fbc024297b7604693d8526 1289647098d3580ea4337f64683dade8be063ca6 145274409be192d35ec288eb094adab40a03c71d 156d08cb4cece82a20e5ac26a794be87d6dfc910 182991788bb25490ea797eaccdad393f0902ae94 207aa9766bc2d0599d32d3e941c9f330053d5e2f 21bb6f8c891e464774224c41ce502cc5c13e5cae 2248915961015472227a6ddc5089f3144d0c29a0 257b8ed998c1b1a190a83686edcd8f8f3a07bc32 289f0d644c0806456e65a3b22fbe6b1769281c76 2c960ea9f5d47017fb86dedb0f712ae8cc2a9f48 30d3ed98603ffb5167f283c63e34aa74e4711250 34a00d8e6c87ebd55a5335d1be487e5998fbe3ea 36b22736374e684edc31c6328559b0c1ac6f37cb 396a37509f9fa7b5c8eac5ba5617c49afc76513a 3d1d86cdeb3d8892316f51c0682797b461caf357 3ecfa2eb08d8b3421d02a4b84133036f788f25d5 3f0512b4bb1822a18f5fc39b25f4a28e458380cf 3f783774152812a94333a3b1a0419fbcf37c59c2 4112f032951905b12f8d8fb41555b59cb5a53683 42d3cf9e499f9d6e41d0cdb97db927fc56bb634e 42fd438fc653c9aab1c98ce7f3814eb802afe349 4b3b332d9bbbbf9120513332efb13964f509cc63 4c0cbd0a10c918278d1ee29a9f9812aca110e5cc 4ca7caf2410ce9988489e4d56133ed428ee91eab 4f9e3192f356d4215cb5268e13158a39b2b3fb82 5316a3692ffe3b200a21f68d0eabc155f4e220ff 551e68553d5a9e7a10c5243b1ee994f7c58bb24c 559c4065a7dc40de4df1c0f73f4f559679df5de6 55ac4884a0db0be4dd23e473fda420642debdca1 5a0817fa36c39ad5bd8cd31efdde29f07800400e 5c2131c0cfc5756dbaab18d07af5c651910bf063 5d2338e5de3109a30ad013e907b77608b2a67ea0 5f5583c0b27921e3ca149c6adf9517926be7d47c 626a93c394008f915c322cb02e0090819356f64d 6394863444286e15bca62df55eb3eb5b9164c539 668cecc0fa4878d73e0c1f9cfc7a3cba076b351b 66b777c0d9ddf441aad992e188dcc754c3f2294c 6a5b59f937126f7362c639b390d1af75780e408b 6b196be287e3c81efe2b1ff902dfefd7ba3c77ab 6c297799002d2451fe80a4ecd1918ae8eb7131ba 6c5974b3b1714cd25ad591f576eafc1397677b93 7099cb1fb6669dc9a43b9dac84b836d3cc90654b 711c1f32e631b110a96b67a631a5a60dd5a3c3ba 75a9d87f1f0512571020607651394af2e6e09c05 7aeddd03c7a25dc6ff0e58c9105abb62a4ec60dd 7e59e784692cca75070fd6f56c28d9410f324608 7eeea62af50a24a9430ca5d2f27b5affa23e8f33 813d44558343c93390e22dba77cd0ba14b488030 824fa05cf69d0f3b5a685ffa52216f7d2cee9b8e 836176fa863e35038fc43d77e01a22cb2975a799 84892f7c99faa78ca947d9fefed0d5ed66572c3a 87777c6d08a65e1fd26e226c4c9930355169c595 88be49a12166cd6687041c80d5313a9f0fc293c3 8efbb66aabc796d553560e28f16f42ad1a53fea3 8f7876e73f622e88ab302b714f7710042a6f9900 92710e2b9b37cfee4d2bc0dc7fcdc5d42c36c666 93c1cfecdbaa4e4e7e611f643cd2871b335c86c0 978e2752286ef2e40db56ec9ca1adc2810a7d258 98744bf35d2009826fcc32806b753acce0b06581 9abeb878f477e4bbff5e96a3135fdf9310ba2b52 9c18f3244880c456091ecc4b00c7ff8e25a8809b 9cf6df0370d23cbf941476218c68f75fc385097f 9e5b9fce2ccc74fef3425b4566bbc6392760bb47 9ff8faf995db3fd0b97632fdb0a3f19c91c17850 a2a8c8a12c7863707ad6ed7f76a0cdcdfd845143 a2e7d6d6b16b4601a8a5ebd5a923d282a6085017 a57951231aa9d5de376841e107e69d45a7193c91 a71b5221f732d87dadf9a47535b76fa7d2a8c533 afda3f5ec8a1e7bbfd8f4bacf5d75f47acabdcbb b5d0a3667d091bd0db77488cb2b75386cea7e417 b8199ad598d67af901ed50c531d27d9e646f4346 b866ffb6ea9725dc356b8c18fd4030dc42062cb1 b9e90a7f70a06c1fd7f6d1c8300063cb63b86e48 bb517e1f26b5090b5067bbde5014ef5e9ee5be13 c012837e5a54e31b1685cdff5aa10d8c6b86424b c8a1cf6ad448ca6d71df646061d539ffe6292562 c970cd3da37d10984d7538af567f393a9d506b3c ca58e8264ee766ded96b8ff757f35752c4eb80b0 cb66e44c386e25bef4783613e81e09c5ce356782 cd2ee086ec41dd849a00e1a11f43beb2282f04c2 cdde2d54f226cf4a0d1ba27c75eacb42cb35531f cf8b5aba109ec311e17c0aaebcb77b52c16299a9 d21553396163b8ee0194699c3a03b358cb70a5a0 d2755cc027ab487d84ddb799b6292fc4e9c37e78 d3081b632290d72447f9a0091d68a865a7aa9570 d6cfb7fafe73f689b8e9cf1141710aaef90d440a d6d67ee0ddf5a4fd43c36de527d5d6b4b88ec04b d9f9a264b5855e8c2fbdb052353a191cd8839c3f db689ec36b3921c440e4559a8c1e862b46dfa61a e2935e843a7e2c76729f585f565f7f727e3134bf e42aabcb980574b6fa6c90e51d4b8351a3241d38 e486b94577f15bec49e1314c53d8724bdbc1df0d e4900ef8ade007320c173ec5feac89e01d193d18 e7877ba03f0af665a52fdf4c89c83f5274bbb576 e7ecd5219a429820e3206052c226ee6d9caef262 e9624fe1f9283c3e6438a83c33cbf71ff00c7a7c eb37e48607aea7c9963caffb0c840a4af60a11c5 eb4f72ffe202d1a5ae0cda95a3c67cbba70e3950 ee15ad5933fed0c13c095597ff9cf3d381502bd5 ee2c9d8208d1f440f03d9ae9d4f3c2eac71c5a5f ef50ad5a8dcd696d00bb3f69448034e990407e0e f0faed65e77bad3b23632ebfd136dddf852f8dd6 f1a6e30b0b151a4cfdbd6b4704705e71603d650c fa373d7b36b5e7e187d02a024f5c8bde93c07f2b fa463f131f669b0119da51a5956ea2d63f91478e faef79f94849b9cd76e20b1018b908964e446039 fb7a947320ab10fe2a398a57e185275a99f41963 ff929fcaacc72157afb187fe17572bee757e7562
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-bin-dbgsym/apache2-bin-dbgsym_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 3546688
+MD5sum: 0e96b037cc9d2de17975a5cdd3ff3b85
+SHA256: 6a4455f5e18a7287eb74e2ba1008fa32d851315f48fba3d23124936fcd98c1fa
+Description: debug symbols for apache2-bin
+
 Package: apache2-bin
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -133,6 +151,33 @@ Description: Apache HTTP Server (modules and other binary files)
  web-server instance. Install the "apache2" package to get a fully working
  instance.
 
+Package: apache2-bin
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 5104
+Depends: perl:any, libapr1t64 (>= 1.7.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libaprutil1t64 (>= 1.6.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.28.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), liblua5.4-0 (>= 5.4.6), libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libsystemd0, libxml2-16 (>= 2.14.1), zlib1g (>= 1:1.1.4)
+Suggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser
+Breaks: fossil (<< 1:2.24-5~)
+Provides: apache2-api-20120211, apache2-api-20120211-openssl1.1
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-bin/apache2-bin_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 1359004
+MD5sum: 84164e4acbb4d8dc1346cd13c03d35c4
+SHA256: 1af9ca69b8c45170826c5f1f1cf73f5195501ce118563853d9c7f12bd94031d7
+Description: Apache HTTP Server (modules and other binary files)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package contains the binaries only and does not set up a working
+ web-server instance. Install the "apache2" package to get a fully working
+ instance.
+
 Package: apache2-data
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -194,6 +239,29 @@ Filename: pool/resolute/main/apache2-data/apache2-data_2.4.66-2ubuntu2.8+fp7_all
 Size: 172090
 MD5sum: 6eb2906a5dae89ca796cd846016e73f1
 SHA256: 41a942ae9ecce862538f537effe9ccc01961d910faf492553d6a309eea29e51f
+Description: Apache HTTP Server (common files)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package contains architecture-independent common files such as icons,
+ error pages and static index files.
+
+Package: apache2-data
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 857
+Section: httpd
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-data/apache2-data_2.4.66-2ubuntu2.9+fp7_all.deb
+Size: 172100
+MD5sum: e6fd14bb1853c41c1ac30de49a62332d
+SHA256: 9c4f7d21af1365e89e0805f9c6514ca8ba87b917ae9f145338707ddb5a504372
 Description: Apache HTTP Server (common files)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -295,6 +363,37 @@ Description: Apache HTTP Server (development headers)
   - Site configuration files
   - Global configuration files
 
+Package: apache2-dev
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 1003
+Depends: debhelper (>= 10), libapr1-dev, libaprutil1-dev, libpcre2-dev, openssl, perl:any
+Provides: dh-apache2, dh-sequence-apache2
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-dev/apache2-dev_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 200312
+MD5sum: 40b14f711553702abb792d43a4e97d3d
+SHA256: d6a744beb015242aa47298865601b37a72d1c8b876085f6fc57138f4e1163c0d
+Description: Apache HTTP Server (development headers)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides development headers and the apxs2 binary for the Apache
+ 2 HTTP server, useful to develop and link third party additions to the Debian
+ Apache HTTP server package.
+ .
+ It also provides dh_apache2 and dh sequence addons useful to install various
+ Debian Apache2 extensions with debhelper. It supports
+  - Apache 2 module configurations and shared objects
+  - Site configuration files
+  - Global configuration files
+
 Package: apache2-doc
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -358,6 +457,30 @@ Filename: pool/resolute/main/apache2-doc/apache2-doc_2.4.66-2ubuntu2.8+fp7_all.d
 Size: 3894040
 MD5sum: 43a4ca7ef040a1ca134ab8a3e8351c94
 SHA256: e0d5317179b4455ef7af590cf682685c5e427f6b1dd3ae650e11fda53ce552db
+Description: Apache HTTP Server (on-site documentation)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides the documentation for the Apache 2 HTTP server. The
+ documentation is shipped in HTML format and can be accessed from a local
+ running Apache HTTP server instance or by browsing the file system directly.
+
+Package: apache2-doc
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 25143
+Recommends: apache2
+Section: doc
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-doc/apache2-doc_2.4.66-2ubuntu2.9+fp7_all.deb
+Size: 3894330
+MD5sum: 3c41ee978b3b4b6245f655c7919856a7
+SHA256: 54a0d74029874ced7b2d0a86e8056d32dd9120ce52e11957d7a9c3befb66c71a
 Description: Apache HTTP Server (on-site documentation)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -439,6 +562,30 @@ Description: Apache HTTP Server (mod_ssl development headers)
  This package provides the development header and the dependencies for
  modules that interact with mod_ssl's internal openssl state.
 
+Package: apache2-ssl-dev
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 13
+Depends: apache2-dev (= 2.4.66-2ubuntu2.9+fp7), libssl-dev
+Section: httpd
+Priority: optional
+Multi-Arch: same
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-ssl-dev/apache2-ssl-dev_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 3010
+MD5sum: 3f235e98bb2606c7fd0d0b6c5c8af3d5
+SHA256: da4cd25f0a041a4429896d75f807350694d0d655840e3d03d9c92557239ae4c2
+Description: Apache HTTP Server (mod_ssl development headers)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides the development header and the dependencies for
+ modules that interact with mod_ssl's internal openssl state.
+
 Package: apache2-suexec-custom-dbgsym
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -491,6 +638,24 @@ Filename: pool/resolute/main/apache2-suexec-custom-dbgsym/apache2-suexec-custom-
 Size: 12976
 MD5sum: bf2436877be75f0d991ba22f93e318d0
 SHA256: 03fdff6560987f42cbe82d1bc18a4169f1c8b0a7e19eed4378eeb8f1bea23751
+Description: debug symbols for apache2-suexec-custom
+
+Package: apache2-suexec-custom-dbgsym
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 35
+Depends: apache2-suexec-custom (= 2.4.66-2ubuntu2.9+fp7)
+Section: debug
+Priority: optional
+Auto-Built-Package: debug-symbols
+Build-Ids: c247d57050c6505d81929b7dcb200d6e93508653
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-suexec-custom-dbgsym/apache2-suexec-custom-dbgsym_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 12978
+MD5sum: c74942b92ad7a8aef958816c8878ef65
+SHA256: 42b7018239cd88ecf36280bcffb5b8a2f768d09a8da596ebf325704ead41f93b
 Description: debug symbols for apache2-suexec-custom
 
 Package: apache2-suexec-custom
@@ -568,6 +733,31 @@ Description: Apache HTTP Server configurable suexec program for mod_suexec
  recommended that you use the standard suexec helper program from the
  apache2-suexec-pristine package instead.
 
+Package: apache2-suexec-custom
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 77
+Depends: apache2-bin, libc6 (>= 2.38)
+Provides: apache2-suexec
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-suexec-custom/apache2-suexec-custom_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 24104
+MD5sum: 96a377103aebe4f7f33d60b17dad0043
+SHA256: 10eec7e248ca467fed6f792f28519aca15c419b567e70df8bb73a1fbab381935
+Description: Apache HTTP Server configurable suexec program for mod_suexec
+ Provides a customizable version of the suexec helper program for mod_suexec.
+ This is not the version from upstream, but can be configured with a
+ configuration file.
+ .
+ If you do not need non-standard document root or userdir settings, it is
+ recommended that you use the standard suexec helper program from the
+ apache2-suexec-pristine package instead.
+
 Package: apache2-suexec-pristine-dbgsym
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -620,6 +810,24 @@ Filename: pool/resolute/main/apache2-suexec-pristine-dbgsym/apache2-suexec-prist
 Size: 11642
 MD5sum: 380affd9d144122981e94535f197401a
 SHA256: db2a6d05cdbcce6b593e23e4ace0d7c69066dcc75331da01785fa1061b73b335
+Description: debug symbols for apache2-suexec-pristine
+
+Package: apache2-suexec-pristine-dbgsym
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 34
+Depends: apache2-suexec-pristine (= 2.4.66-2ubuntu2.9+fp7)
+Section: debug
+Priority: optional
+Auto-Built-Package: debug-symbols
+Build-Ids: 934a53d2b97f46d5fd6b477f8f0eb51d6b672cb8
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-suexec-pristine-dbgsym/apache2-suexec-pristine-dbgsym_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 11644
+MD5sum: 89e6b7c8e810629563c6f893e9bab436
+SHA256: b0497662688ef034667f6c3cbbd1568fb768b71eb32cfd5cfcacd6dad0529892
 Description: debug symbols for apache2-suexec-pristine
 
 Package: apache2-suexec-pristine
@@ -685,6 +893,27 @@ Description: Apache HTTP Server standard suexec program for mod_suexec
  compiled with document root /var/www and userdir suffix public_html. If you
  need different settings, use the package apache2-suexec-custom.
 
+Package: apache2-suexec-pristine
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 67
+Depends: apache2-bin, libc6 (>= 2.38)
+Provides: apache2-suexec
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-suexec-pristine/apache2-suexec-pristine_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 22524
+MD5sum: 68d606e5ea38bac40c62fa2688457941
+SHA256: 58e106e7dc67facb70e2bdb396725f92894b95337c77c6e5e54e2eedad5d7bda
+Description: Apache HTTP Server standard suexec program for mod_suexec
+ Provides the standard suexec helper program for mod_suexec. This version is
+ compiled with document root /var/www and userdir suffix public_html. If you
+ need different settings, use the package apache2-suexec-custom.
+
 Package: apache2-utils-dbgsym
 Source: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
@@ -737,6 +966,24 @@ Filename: pool/resolute/main/apache2-utils-dbgsym/apache2-utils-dbgsym_2.4.66-2u
 Size: 120144
 MD5sum: 50441378ae53face9e6567267f8a66cf
 SHA256: b708b8fe1375dfa6e4b0660b68c28b39aa65a89e1e782109c088cafb7c86ef2f
+Description: debug symbols for apache2-utils
+
+Package: apache2-utils-dbgsym
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 297
+Depends: apache2-utils (= 2.4.66-2ubuntu2.9+fp7)
+Section: debug
+Priority: optional
+Auto-Built-Package: debug-symbols
+Build-Ids: 06a739e6ee3d9e4f3edaa3c6ebd913c61f5fad83 3de720c811e0e2be8291d4e00af924f9b69b1e63 611e96071176673bb65ce2fcc97c1d86a91c4869 659f6157c30597b54f3ed3ce6029e1cbb65aa03a 91b565e49a76c0b3a16880dc14e922895e3d96d2 9b670ff6f5eeb6ffa572524d5bb71f8d37dc0094 9ee92896d22dfdc9adc979ee3ffe773f8345e431 c47c63e88839fa5f8ef8e0e3c636d6daee310e88 de76d49c2a8d4209c4e1c7ca8c738a5b2bf796db f0d3d9402ab224a413701b76487bcd3819b65f4f
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-utils-dbgsym/apache2-utils-dbgsym_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 120192
+MD5sum: 4399ae6036755d654ee877f918a6fb56
+SHA256: 8c15a8704c0b35e85214fe610c24180bd3c26afe3de14b0991c63e207dc1121f
 Description: debug symbols for apache2-utils
 
 Package: apache2-utils
@@ -832,6 +1079,37 @@ Description: Apache HTTP Server (utility programs for web servers)
   - check_forensic (Extract mod_log_forensic output from Apache log files)
   - httxt2dbm (Generate dbm files for use with RewriteMap)
 
+Package: apache2-utils
+Source: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 326
+Depends: libapr1t64 (>= 1.4.8-2~), libaprutil1t64 (>= 1.5.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libssl3t64 (>= 3.0.0)
+Section: httpd
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2-utils/apache2-utils_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 96042
+MD5sum: 01d58cd821bbf41cae7b321b1b77c801
+SHA256: 922206bb5dfca2e2c786675cc7cc1a8ca613f9c1d1bf3de7b34a544f28da7e80
+Description: Apache HTTP Server (utility programs for web servers)
+ Provides some add-on programs useful for any web server.  These include:
+  - ab (Apache benchmark tool)
+  - fcgistarter (Start a FastCGI program)
+  - logresolve (Resolve IP addresses to hostnames in logfiles)
+  - htpasswd (Manipulate basic authentication files)
+  - htdigest (Manipulate digest authentication files)
+  - htdbm (Manipulate basic authentication files in DBM format, using APR)
+  - htcacheclean (Clean up the disk cache)
+  - rotatelogs (Periodically stop writing to a logfile and open a new one)
+  - split-logfile (Split a single log including multiple vhosts)
+  - checkgid (Checks whether the caller can setgid to the specified group)
+  - check_forensic (Extract mod_log_forensic output from Apache log files)
+  - httxt2dbm (Generate dbm files for use with RewriteMap)
+
 Package: apache2
 Version: 2.4.66-2ubuntu2.6+fp5
 Architecture: amd64
@@ -899,6 +1177,31 @@ Filename: pool/resolute/main/apache2/apache2_2.4.66-2ubuntu2.8+fp7_amd64.deb
 Size: 102312
 MD5sum: f85260eb751f8082cccac1365052f288
 SHA256: 5f8226c1bc48a81c83bdc448c7bd66296e60a5a7822f28ec77095e4b6ee31515
+Description: Apache HTTP Server
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ Installing this package results in a full installation, including the
+ configuration files, init scripts and support scripts.
+
+Package: apache2
+Version: 2.4.66-2ubuntu2.9+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 463
+Depends: apache2-bin (= 2.4.66-2ubuntu2.9+fp7), apache2-data (= 2.4.66-2ubuntu2.9+fp7), apache2-utils (= 2.4.66-2ubuntu2.9+fp7), media-types, procps, perl:any
+Recommends: ssl-cert
+Suggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, ufw, www-browser
+Provides: httpd, httpd-cgi
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/resolute/main/apache2/apache2_2.4.66-2ubuntu2.9+fp7_amd64.deb
+Size: 102424
+MD5sum: 70ecd6afcbb8c9f02395067ed083882c
+SHA256: f6cd4ae3da7d2fd6f1597fc19e45a4b4ea0f043d08e1fab5bda824d235576b86
 Description: Apache HTTP Server
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -1708,3 +2011,21 @@ SHA256: d0c4e29340fcfc59c526d54ce60f8f95f2ee878e3c36c6ea8049b6545c409446
 Description: CalDAV and CardDAV server (freePanel's build)
  Radicale 3.9.1 with the pure-Python libraries it imports when freePanel
  sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), libpass (1.9.4), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).
+
+Package: radicale
+Version: 3.9.3-1+fp1~ubuntu26.04
+Architecture: all
+Maintainer: freePanel <support@atlantishosting.net>
+Depends: python3 (>= 3.14), python3 (<< 3.15), python3-bcrypt, adduser
+Conflicts: python3-radicale
+Replaces: python3-radicale
+Section: net
+Priority: optional
+Homepage: https://radicale.org/
+Filename: pool/resolute/main/radicale/radicale_3.9.3-1+fp1~ubuntu26.04_all.deb
+Size: 1420168
+MD5sum: efdc8460f729836516815300552d8dc5
+SHA256: e659acae873569124159ad88425a19d85fa1686445ba4a8f0568232f08b20a47
+Description: CalDAV and CardDAV server (freePanel's build)
+ Radicale 3.9.3 with the pure-Python libraries it imports when freePanel
+ sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), passlib (1.9.6), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).

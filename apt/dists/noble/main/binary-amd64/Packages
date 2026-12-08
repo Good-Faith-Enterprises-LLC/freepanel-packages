@@ -76,6 +76,32 @@ Description: Apache HTTP Server (modules and other binary files)
  web-server instance. Install the "apache2" package to get a fully working
  instance.
 
+Package: apache2-bin
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 5036
+Depends: perl:any, libapr1t64 (>= 1.7.0), libaprutil1-dbd-sqlite3 | libaprutil1-dbd-mysql | libaprutil1-dbd-odbc | libaprutil1-dbd-pgsql | libaprutil1-dbd-freetds, libaprutil1-ldap, libaprutil1t64 (>= 1.6.0), libbrotli1 (>= 0.6.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libcurl4t64 (>= 7.28.0), libjansson4 (>= 2.14), libldap2 (>= 2.6.2), liblua5.4-0 (>= 5.4.6), libnghttp2-14 (>= 1.50.0), libpcre2-8-0 (>= 10.22), libssl3t64 (>= 3.0.0), libxml2 (>= 2.7.4), zlib1g (>= 1:1.1.4)
+Suggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser
+Provides: apache2-api-20120211, apache2-api-20120211-openssl1.1
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-bin/apache2-bin_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 1341910
+MD5sum: 36d1b7ff3d5b63d3adf1398fdcbf1356
+SHA256: 93b7c9a1165462cebaef54796b1aa206ff3e8bce5f2ff1364d23f082d7e356dc
+Description: Apache HTTP Server (modules and other binary files)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package contains the binaries only and does not set up a working
+ web-server instance. Install the "apache2" package to get a fully working
+ instance.
+
 Package: apache2-data
 Source: apache2
 Version: 2.4.58-1ubuntu8.17+fp5
@@ -137,6 +163,29 @@ Filename: pool/main/apache2-data/apache2-data_2.4.58-1ubuntu8.19+fp7_all.deb
 Size: 172368
 MD5sum: 56d26e3e47d7dfbffe6e740933b54386
 SHA256: d57e14d0f2acecbf611066c33646d72bc4bf9b53f7f06769f7ed6030ee9f66e0
+Description: Apache HTTP Server (common files)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package contains architecture-independent common files such as icons,
+ error pages and static index files.
+
+Package: apache2-data
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 857
+Section: httpd
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-data/apache2-data_2.4.58-1ubuntu8.20+fp7_all.deb
+Size: 172514
+MD5sum: 56048d134e61296f76b3c689fc979e66
+SHA256: d94023394fa7b2d6303ac94064d80ac445c0c4299f3fb749165f1a212db93b5c
 Description: Apache HTTP Server (common files)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -238,6 +287,37 @@ Description: Apache HTTP Server (development headers)
   - Site configuration files
   - Global configuration files
 
+Package: apache2-dev
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 1000
+Depends: debhelper (>= 10), libapr1-dev, libaprutil1-dev, libpcre2-dev, openssl, perl:any
+Provides: dh-apache2, dh-sequence-apache2
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-dev/apache2-dev_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 204962
+MD5sum: f07c94f05b53fa7d8ebc5573d30c9544
+SHA256: 54f17efc30ed3f7b0f706ee9c91e93af135d541401b8acca6d009b2823824862
+Description: Apache HTTP Server (development headers)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides development headers and the apxs2 binary for the Apache
+ 2 HTTP server, useful to develop and link third party additions to the Debian
+ Apache HTTP server package.
+ .
+ It also provides dh_apache2 and dh sequence addons useful to install various
+ Debian Apache2 extensions with debhelper. It supports
+  - Apache 2 module configurations and shared objects
+  - Site configuration files
+  - Global configuration files
+
 Package: apache2-doc
 Source: apache2
 Version: 2.4.58-1ubuntu8.17+fp5
@@ -301,6 +381,30 @@ Filename: pool/main/apache2-doc/apache2-doc_2.4.58-1ubuntu8.19+fp7_all.deb
 Size: 3902220
 MD5sum: f321be027e1c40449bbe3e7d52ea6dd7
 SHA256: 80f2a5c36b2a8826b2259b3f3009645fc1551fc6b9162e378057575340f805c6
+Description: Apache HTTP Server (on-site documentation)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides the documentation for the Apache 2 HTTP server. The
+ documentation is shipped in HTML format and can be accessed from a local
+ running Apache HTTP server instance or by browsing the file system directly.
+
+Package: apache2-doc
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: all
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 25127
+Recommends: apache2
+Section: doc
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-doc/apache2-doc_2.4.58-1ubuntu8.20+fp7_all.deb
+Size: 3902046
+MD5sum: 85a69091ebea273370918bf3acbc1a34
+SHA256: db4a0d363172a95bab876a9c92ae9e30f0aa6c9493e31f3e34ddcfa1cc198e32
 Description: Apache HTTP Server (on-site documentation)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -374,6 +478,30 @@ Filename: pool/main/apache2-ssl-dev/apache2-ssl-dev_2.4.58-1ubuntu8.19+fp7_amd64
 Size: 2990
 MD5sum: 8b0f68b14698c9be8d51ddd5edabb086
 SHA256: a761c66eaee1507507577750e192361ab09658d739c15f5d91ec9b83a054ba68
+Description: Apache HTTP Server (mod_ssl development headers)
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ This package provides the development header and the dependencies for
+ modules that interact with mod_ssl's internal openssl state.
+
+Package: apache2-ssl-dev
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 13
+Depends: apache2-dev (= 2.4.58-1ubuntu8.20+fp7), libssl-dev
+Section: httpd
+Priority: optional
+Multi-Arch: same
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-ssl-dev/apache2-ssl-dev_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 2992
+MD5sum: 64984252ad0f8786e1068e656e427e15
+SHA256: 5dbd4facebf95b7007d3e2fe21e35deec0767c64559cd1e24294fd77ccecc747
 Description: Apache HTTP Server (mod_ssl development headers)
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -457,6 +585,31 @@ Description: Apache HTTP Server configurable suexec program for mod_suexec
  recommended that you use the standard suexec helper program from the
  apache2-suexec-pristine package instead.
 
+Package: apache2-suexec-custom
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 83
+Depends: apache2-bin, libc6 (>= 2.38)
+Provides: apache2-suexec
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-suexec-custom/apache2-suexec-custom_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 31038
+MD5sum: 1b57ae89c51409d23584128e2dccd070
+SHA256: 33fe70acb66d8486b75953be8f68ff267500b8b2dd4225b24060d0fd13de219b
+Description: Apache HTTP Server configurable suexec program for mod_suexec
+ Provides a customizable version of the suexec helper program for mod_suexec.
+ This is not the version from upstream, but can be configured with a
+ configuration file.
+ .
+ If you do not need non-standard document root or userdir settings, it is
+ recommended that you use the standard suexec helper program from the
+ apache2-suexec-pristine package instead.
+
 Package: apache2-suexec-pristine
 Source: apache2
 Version: 2.4.58-1ubuntu8.17+fp5
@@ -515,6 +668,27 @@ Filename: pool/main/apache2-suexec-pristine/apache2-suexec-pristine_2.4.58-1ubun
 Size: 29448
 MD5sum: 1c2d5e52a0e7a4ebdd1d61df63a13309
 SHA256: 8d7d301ab8893b12e1173287d569ea38f3abc28551c1a1782d20a649af06deca
+Description: Apache HTTP Server standard suexec program for mod_suexec
+ Provides the standard suexec helper program for mod_suexec. This version is
+ compiled with document root /var/www and userdir suffix public_html. If you
+ need different settings, use the package apache2-suexec-custom.
+
+Package: apache2-suexec-pristine
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 73
+Depends: apache2-bin, libc6 (>= 2.38)
+Provides: apache2-suexec
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-suexec-pristine/apache2-suexec-pristine_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 29532
+MD5sum: 90117f156320444942e4a83a1aef08c4
+SHA256: 06defccc105525bafd4690ed0b351633ba4a5af4f8f33d3e1bf6a29459ab4652
 Description: Apache HTTP Server standard suexec program for mod_suexec
  Provides the standard suexec helper program for mod_suexec. This version is
  compiled with document root /var/www and userdir suffix public_html. If you
@@ -613,6 +787,37 @@ Description: Apache HTTP Server (utility programs for web servers)
   - check_forensic (Extract mod_log_forensic output from Apache log files)
   - httxt2dbm (Generate dbm files for use with RewriteMap)
 
+Package: apache2-utils
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 328
+Depends: libapr1t64 (>= 1.4.8-2~), libaprutil1t64 (>= 1.5.0), libc6 (>= 2.38), libcrypt1 (>= 1:4.1.0), libssl3t64 (>= 3.0.0)
+Section: httpd
+Priority: optional
+Multi-Arch: foreign
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2-utils/apache2-utils_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 100996
+MD5sum: ba9a4b095200d146f49b7a0488a27ac6
+SHA256: 2786d4ccbe5049984bd3b4b630a441ac65d5a01d2342062d6a9e8c2d199a2f4e
+Description: Apache HTTP Server (utility programs for web servers)
+ Provides some add-on programs useful for any web server.  These include:
+  - ab (Apache benchmark tool)
+  - fcgistarter (Start a FastCGI program)
+  - logresolve (Resolve IP addresses to hostnames in logfiles)
+  - htpasswd (Manipulate basic authentication files)
+  - htdigest (Manipulate digest authentication files)
+  - htdbm (Manipulate basic authentication files in DBM format, using APR)
+  - htcacheclean (Clean up the disk cache)
+  - rotatelogs (Periodically stop writing to a logfile and open a new one)
+  - split-logfile (Split a single log including multiple vhosts)
+  - checkgid (Checks whether the caller can setgid to the specified group)
+  - check_forensic (Extract mod_log_forensic output from Apache log files)
+  - httxt2dbm (Generate dbm files for use with RewriteMap)
+
 Package: apache2
 Version: 2.4.58-1ubuntu8.17+fp5
 Architecture: amd64
@@ -683,6 +888,32 @@ Filename: pool/main/apache2/apache2_2.4.58-1ubuntu8.19+fp7_amd64.deb
 Size: 104822
 MD5sum: 2ec2b3ba47440557154069e84cfa6a8d
 SHA256: dfe7510b6f61e4f03c6a2fd1bf8101f0c216a59fa155e3565b7fb16d638cffbc
+Description: Apache HTTP Server
+ The Apache HTTP Server Project's goal is to build a secure, efficient and
+ extensible HTTP server as standards-compliant open source software. The
+ result has long been the number one web server on the Internet.
+ .
+ Installing this package results in a full installation, including the
+ configuration files, init scripts and support scripts.
+
+Package: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 457
+Pre-Depends: init-system-helpers (>= 1.54~)
+Depends: apache2-bin (= 2.4.58-1ubuntu8.20+fp7), apache2-data (= 2.4.58-1ubuntu8.20+fp7), apache2-utils (= 2.4.58-1ubuntu8.20+fp7), media-types, perl:any, procps
+Recommends: ssl-cert
+Suggests: apache2-doc, apache2-suexec-pristine | apache2-suexec-custom, www-browser, ufw
+Provides: httpd, httpd-cgi
+Section: httpd
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/apache2/apache2_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 104920
+MD5sum: a5de542711237a3dc7a6a20fb6f2a057
+SHA256: 73d2a830886f9d268c7c873e2c019c49206a97f5941fd0d3869fdfcad50a98f2
 Description: Apache HTTP Server
  The Apache HTTP Server Project's goal is to build a secure, efficient and
  extensible HTTP server as standards-compliant open source software. The
@@ -1134,6 +1365,26 @@ Description: transitional package
  This is a transitional package to apache2 for users of libapache2-mod-md.
  It can be safely removed after the installation is complete.
 
+Package: libapache2-mod-md
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 6
+Depends: apache2 (= 2.4.58-1ubuntu8.20+fp7)
+Section: oldlibs
+Priority: optional
+Multi-Arch: same
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/libapache2-mod-md/libapache2-mod-md_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 806
+MD5sum: 50a942d57f56142c913b727d941a9461
+SHA256: b11e471d84d6daa9eef277482099249d1501daf8efe652825205323899d0de89
+Description: transitional package
+ This is a transitional package to apache2 for users of libapache2-mod-md.
+ It can be safely removed after the installation is complete.
+
 Package: libapache2-mod-proxy-uwsgi
 Source: apache2
 Version: 2.4.58-1ubuntu8.17+fp5
@@ -1189,6 +1440,26 @@ Filename: pool/main/libapache2-mod-proxy-uwsgi/libapache2-mod-proxy-uwsgi_2.4.58
 Size: 996
 MD5sum: ed8b362f922768b47017248b200f20da
 SHA256: 2a49f92c7e20634bd8d5abe4d3fbc3174ce46440e342997faaa911a43097bf89
+Description: transitional package
+ This is a transitional package to apache2 for users of
+ libapache2-mod-proxy-uwsgi.
+ It can be safely removed after the installation is complete.
+
+Package: libapache2-mod-proxy-uwsgi
+Source: apache2
+Version: 2.4.58-1ubuntu8.20+fp7
+Architecture: amd64
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Installed-Size: 10
+Depends: apache2 (= 2.4.58-1ubuntu8.20+fp7)
+Section: oldlibs
+Priority: optional
+Homepage: https://httpd.apache.org/
+Original-Maintainer: Debian Apache Maintainers <debian-apache@lists.debian.org>
+Filename: pool/main/libapache2-mod-proxy-uwsgi/libapache2-mod-proxy-uwsgi_2.4.58-1ubuntu8.20+fp7_amd64.deb
+Size: 998
+MD5sum: 8cc364479f258aa556c28abcf6b6cf0c
+SHA256: 21fa1b0ecfa0787b1957d35f0123d9408c64274aea5ea79a57eb88e219652247
 Description: transitional package
  This is a transitional package to apache2 for users of
  libapache2-mod-proxy-uwsgi.
@@ -1593,3 +1864,21 @@ SHA256: 3ec8d0ebaee2ede773c0e7f33c355468a83122238b6dd3e6dd95037b2498de5f
 Description: CalDAV and CardDAV server (freePanel's build)
  Radicale 3.9.1 with the pure-Python libraries it imports when freePanel
  sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), libpass (1.9.4), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).
+
+Package: radicale
+Version: 3.9.3-1+fp1
+Architecture: all
+Maintainer: freePanel <support@atlantishosting.net>
+Depends: python3 (>= 3.12), python3 (<< 3.13), python3-bcrypt, adduser
+Conflicts: python3-radicale
+Replaces: python3-radicale
+Section: net
+Priority: optional
+Homepage: https://radicale.org/
+Filename: pool/main/radicale/radicale_3.9.3-1+fp1_all.deb
+Size: 1367904
+MD5sum: bd6db1db988998a2ed078dc0b049b25e
+SHA256: 4b85ed698f82c06c8133980ee02271d0fa0eab9f752402d3a8740b64763528db
+Description: CalDAV and CardDAV server (freePanel's build)
+ Radicale 3.9.3 with the pure-Python libraries it imports when freePanel
+ sets it up bundled in /usr/lib/freepanel-radicale: defusedxml (0.7.1), passlib (1.9.6), vobject (0.9.9), python-dateutil (3.0.0), six (1.17.0), pytz (2026.6), tzdata (2026.6).

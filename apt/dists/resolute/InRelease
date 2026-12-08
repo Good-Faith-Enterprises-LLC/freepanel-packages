@@ -5,28 +5,28 @@ Origin: freePanel
 Label: freePanel
 Suite: resolute
 Codename: resolute
-Date: Sun, 15 Nov 2026 19:55:13 UTC
+Date: Tue, 08 Dec 2026 19:40:44 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Ubuntu 26.04
 Acquire-By-Hash: no
 SHA256:
- 4fe79a82536523657cc36a7fc8d3f3481bef41515077fa023643459b668ae70d 92245 main/binary-amd64/Packages
- 5c008181ed5aa90cef32338a6229aa81f88b9ece7c50d2c95a548a9bacf2d083 23037 main/binary-amd64/Packages.gz
+ 163a1cbec2163710710288c1798f8fa38189f0e91db65d57f6fc77553edfcf0e 111992 main/binary-amd64/Packages
+ a28f73e4697086645f16e74e860dce1f4a3aec37acd5c66c979e72722cc3997e 27363 main/binary-amd64/Packages.gz
  d3b68d33a28585b0c280bd2dfe2e8b0ca5dc59fe78256b4b77e0c29604330ad1 89 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAmr6DiEACgkQ+7kTCOyP
-Yak1TA//WMs00mh8OqrazsaTH3nO2a99IK9pwrXSkqlnQZYNW5NrD2nDQLn+Wbpm
-ISKr2qTLC+eR6QDUYZVNO+grdifNLb8uL0paDOCHTqKbd5uI9Pyvd4Ya0ZgmzLsS
-ZZpO9mMXi/fNTE6kVcgEsouIOorzD8XVcVGTvDL+BACBh2utH6XfL3K2qwoCoHD+
-vEfsFObaW00UAZMlBUdhoKn0YFQ7Fdonax8BhD5TbF/3XfOp4Qo+B9K1KXf4XV99
-yZXy4yxhuK4IRQaqODukKkKI3o16rpnuKBr7epvgGleosBPLbvjMMBjXtqHsogOc
-9EJvEudKJlcHJUTIHoOacCcAupZZAAc8PQ+lFGWBGHLVzPrgDk9D9qIOK1oFx85j
-scBFELQ9cb1KVAU9pf/jDXF1DwneN1SFar/oNSqyI23YeWQwmHeYV9wKz+aou5Nq
-TApnAgWgZcdKvSl8y0ecre7VnHbNS/IT1xJRPXKdpmDdqHmy+3xes6vCyc5+Hqbg
-T9UTMDG/xkFJ5rTw4qeCENw/tWt3Ipml6MhxGqRM3fRp1WI44YA39naqInIZfEAp
-xMGRu9AUW0wphuXQBACuZ1gJyOUPFgbGDQwupg4bqRn9TWzaaHpOCmOjCILLMM2Z
-P0myFDiRBUC7zLNoTY4sDOf5lygKgEe3lKuJcpDTS+etTlbMXzQ=
-=va+L
+iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAmsYXTwACgkQ+7kTCOyP
+YanOzw/8DTJmHdR4s490fxXa21jrydgEKGs/POlLHJBJAGD61AHwoVD7viO+PyKM
+G8PII1kOS5PK/d/tMj0lbcA4ly9T7FKnvd54wz05Fmbwy9JLuMrtJ2SLZVSejXSH
+xYqFPV1fZHclkVPicYuSpFLuXbpE1NvgvkTc7PtxjsEUu1fvapDlOyxn18WQOnQa
+SE/9oPDf5sOI2kowGQ+MnVwGL42OTKFILxR/Io+blOcy2bTSqec7oV6x9m4fPIT5
+zf3v1MONTyXbEcKTR4Jj+Q4SlkhdtRMzKwO8930OgamBL2AU1lBilo3er3BThCd4
+nX2wRHifLlGZdDue+IRCnaKhFaus9irf8C/UpMhxQKI/cn8eSszO8JXp0gZCfH6A
+9NZmYT4D8ta+cU8GYJj5OTJ0lJ+TmxamnFQZiv51cGUvvTZ+ps8L+urogKOqlncK
+xAMWHmztC7buYpyKFwu6VjKu0MCsQ5Qgjw7jfOWmW90WIwbA8q/5tBmES3Ckz3zR
+/DP4RsxIO9UxnPgDysABYILDe+P6AQYBKDNaWnEsRVhjj6YdDEVqeCdE2HQ0uKCz
+cmxksjoSdvUUO6HgoPiozyAMfwRjmd81kDbAO2t7fcd4kA49TcpboPXRYU9JWwoX
+aeBVTFwx568R9DwsfutEZnZF47plglFuZYgzzT5VLnchuwRJSK4=
+=AfUb
 -----END PGP SIGNATURE-----

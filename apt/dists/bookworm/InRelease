@@ -5,28 +5,28 @@ Origin: freePanel
 Label: freePanel
 Suite: bookworm
 Codename: bookworm
-Date: Sun, 22 Nov 2026 15:45:11 UTC
+Date: Tue, 08 Dec 2026 19:40:40 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Debian 12
 Acquire-By-Hash: no
 SHA256:
- 7482e5c94bf51e4d1f60cc96370674ddb15a5b2559b8d6ded70a50ec34ea4c11 80792 main/binary-amd64/Packages
- e208dbb2e76763d77ce186bbad55ca2dfd633cafb82af1b2d71a69b2e9f69e8a 21338 main/binary-amd64/Packages.gz
+ 64d472d39b84500c1c0e4cc51f3e20ec347a0df53d3d49243a60595dc9ab92ca 81608 main/binary-amd64/Packages
+ 49189e1f66ae3735a0bc88f4d7bbc6f3e323872b2637f5361789af72e7e787af 21430 main/binary-amd64/Packages.gz
  c5cdfb272f40bd02e971137fe0753a91d3364e66e8fba0cbe79fa93b4558582c 89 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAmsDDgcACgkQ+7kTCOyP
-Yal2ERAAlLy+d2oMGjAv8cA/nshFRGNx1vhP4cbbqTaX69CKNqx90F8IsVrvGsLU
-ky2OFMt/vzbHgT5KcqVXNNGM3kb+aYqc+/VO0xeDR6PBg6IS6lpBfPv/K348aUa8
-YGtAp/8Wtg7jREZFsVjT+qaJ0PrMPch3bu65FeHLILPAcnghOD9mDeh4lutsrGuJ
-1/31t7UwvZtqilM8SKqGL4IjFz2/NJl62WjeEwucQAtkokfBYqzG4BN1RNU24Xmv
-ge24Kpal+V4z7KldMdEBaiHJukovF1BoF2QMO9uAxLPOjxYkXdMsh17p2i4vzEBD
-SFC/cPR7TqpOnaxpRBak4sUivnRdGXCftfmxqaJLSXJrrx8gSIBPcZoo61yLQpe3
-4U3Og+PCKRHeLHSA7ZVvZf7FzLKp3R6c0xxxKURijKe9US7RxFgJhXVEEHask5L1
-brh40mmfUMQA8w0PDS9zlzjbN8DvLmk4WUDKH+RXtJHhfjr8r4G1P6K7GnMR7End
-qXrPwAREu9ppO+u/dLhumJP3GzgdLm+vkJ7TxLBdnlAasn5fdnfHSh0pVqzr0f3V
-zkzj6cD7tHcmr5Sx3QVZXuBKFgWG8uen7M8Pkobl82NJ8jhqCT4a4B9Fla0rt10v
-RjNc5T+R9QfBdRD0gpEFsbqRTrJlVHktMegS4+l5CELlCAYIyig=
-=WM6r
+iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAmsYXTgACgkQ+7kTCOyP
+Yamoog/+M95jfFyIdNI5gncZ+IYhx/Ofd43QeCpk7spxOEu8Vps6PxdOlWgiv5tq
+qVFyqeaR1zduQYOdFeYjrkM1RgE6sTNyljFcJKY3X9KPZ9Uk2n9B4rK8zFpo0M6y
+GDjXFEgypoXv41xlWEfTYKE7zLXwURmXRX3BsmARNxg0dvAJKJsnDxpr3rOkyjRD
+DA4iJz6iADXBC6bbmL+2dPDrvJAdp8PvsUGeJdAH78ja8jNCw1JzUtXIJ3OnQ1G1
+Ef725lEDiaEDJV98pNXMgBHayVcYIlxQnWX4AODTf9u/WC4JEiJjcwPbTjmJo1u8
++VxLMalVw4azH2hHWaNXZeSU/HjmQ/g3Jz9lJFBkhg0ogPh/FsSej0QYH1cvWg9q
+n0wC1XOs9gl88SsKgbIXs94lgKbGRdypoi/aUMAKhL5tSRntbGMShRPKrAJz1BDB
+rswsMy7nMtLP7FsMmdrFmjWtE7nEIIIzetxo+7kCeTlsWgnNedHzK7Z8Sj1mvFqe
+JV+k5GUz5Eo7OcdXz0Qh34BDlAuezJcW2tar9qZ8+pBq4CqROntbGOr97knlshA4
+BPAD1GspkdKgXI3CQ5e3VirENZPjn39i3fjJmFyK+GlxDWEZetFLmuiDVb/Vel4r
+qpGNtLSguAwkiBrQvL0NfzIrzevnzb3HJnGw8aFjSZHNun/i408=
+=vUBM
 -----END PGP SIGNATURE-----
