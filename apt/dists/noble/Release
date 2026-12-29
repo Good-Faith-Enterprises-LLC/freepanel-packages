@@ -2,12 +2,12 @@ Origin: freePanel
 Label: freePanel
 Suite: noble
 Codename: noble
-Date: Tue, 08 Dec 2026 19:40:36 UTC
+Date: Tue, 29 Dec 2026 20:08:19 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Ubuntu 24.04
 Acquire-By-Hash: no
 SHA256:
- 7cfba40cca6a743bb1659f17abed6ec66adbdaab4453acc1b8b7b0d83e0136ef 85381 main/binary-amd64/Packages
- 737f0674ea75f168532e7268b985c7812fcf6ed8ce8d958cd419a6f51ef3e22f 13113 main/binary-amd64/Packages.gz
+ 2b4d2d2a572977f737da2ec2f5ad84159645006cfbce8140c11ae0065ff6a323 99246 main/binary-amd64/Packages
+ dee4bfdc171aed2206c746a60c2eb5a0bc04f5e592f9294714893fa1ca949382 14296 main/binary-amd64/Packages.gz
  80a55364eba102ceb9553c88bfa9cf21f5c2eb5e9e4e848e75fe873703544f34 86 main/binary-amd64/Release

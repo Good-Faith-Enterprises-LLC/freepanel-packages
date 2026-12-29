@@ -5,28 +5,28 @@ Origin: freePanel
 Label: freePanel
 Suite: bookworm
 Codename: bookworm
-Date: Tue, 08 Dec 2026 19:40:40 UTC
+Date: Tue, 29 Dec 2026 20:08:22 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Debian 12
 Acquire-By-Hash: no
 SHA256:
- 64d472d39b84500c1c0e4cc51f3e20ec347a0df53d3d49243a60595dc9ab92ca 81608 main/binary-amd64/Packages
- 49189e1f66ae3735a0bc88f4d7bbc6f3e323872b2637f5361789af72e7e787af 21430 main/binary-amd64/Packages.gz
+ 9d649431d69b7b7f037df2188ad368ca2cc94581d82e0fa96abbc2a337213315 102444 main/binary-amd64/Packages
+ a12df412a11adb297025441b07e12b17f76c6713b0063e25ca2f9ac44a157c10 25998 main/binary-amd64/Packages.gz
  c5cdfb272f40bd02e971137fe0753a91d3364e66e8fba0cbe79fa93b4558582c 89 main/binary-amd64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAmsYXTgACgkQ+7kTCOyP
-Yamoog/+M95jfFyIdNI5gncZ+IYhx/Ofd43QeCpk7spxOEu8Vps6PxdOlWgiv5tq
-qVFyqeaR1zduQYOdFeYjrkM1RgE6sTNyljFcJKY3X9KPZ9Uk2n9B4rK8zFpo0M6y
-GDjXFEgypoXv41xlWEfTYKE7zLXwURmXRX3BsmARNxg0dvAJKJsnDxpr3rOkyjRD
-DA4iJz6iADXBC6bbmL+2dPDrvJAdp8PvsUGeJdAH78ja8jNCw1JzUtXIJ3OnQ1G1
-Ef725lEDiaEDJV98pNXMgBHayVcYIlxQnWX4AODTf9u/WC4JEiJjcwPbTjmJo1u8
-+VxLMalVw4azH2hHWaNXZeSU/HjmQ/g3Jz9lJFBkhg0ogPh/FsSej0QYH1cvWg9q
-n0wC1XOs9gl88SsKgbIXs94lgKbGRdypoi/aUMAKhL5tSRntbGMShRPKrAJz1BDB
-rswsMy7nMtLP7FsMmdrFmjWtE7nEIIIzetxo+7kCeTlsWgnNedHzK7Z8Sj1mvFqe
-JV+k5GUz5Eo7OcdXz0Qh34BDlAuezJcW2tar9qZ8+pBq4CqROntbGOr97knlshA4
-BPAD1GspkdKgXI3CQ5e3VirENZPjn39i3fjJmFyK+GlxDWEZetFLmuiDVb/Vel4r
-qpGNtLSguAwkiBrQvL0NfzIrzevnzb3HJnGw8aFjSZHNun/i408=
-=vUBM
+iQIzBAEBCgAdFiEEQ533bDstW8zqJfZS+7kTCOyPYakFAms0EzYACgkQ+7kTCOyP
+YanFKw/+NHKaXitvKF9JpzyFphdvJ8a0VDCTdsXX7vx2WfyoBuOf9aVs1eBTHnKa
+b40Uifk1akS8J53iAGoiCeEcrSPpTEpSjuRfbqNoNz1bG2p30PF1ieaxlaOKl4Zq
+X9M5+Io8fRQV6twBf2ihk4UM4PPTb/dNEjwdr2QH+VB7TQ5hlvmzjv1FgZTq8ql3
+N/A8bwC2yrpKLZvnYoFbqzf6f4VBvW29KWyPfvd9fSsyFjCVjNCDqfgMFOE6r3V9
+2Kex681NaSTGJQ+YQAn1NngsIx3Wl+670Tt5QzU1wWRwjNTHPbtujc0B1Zq+OxQh
+6gRMx7QrcVaDwUpsSYHuDl/tpN6Y5a9nQhEogXiJoQLxRwhRdYLKSzPf2HUSo7tC
+LiGspE+sXmy/VHHNBgspYvZ0wPw3+MeN1ZGAnax+DqjQBkV5DZfTlI/jcSvN13Yv
+Vcb1dTqF33nUdRsvfVcTrnQkfSYKdf0qSVJdePBFQ4RAexsZ5ivFdZK5wR1k0U0J
+9kHAeSXs9UMhD+CHuQqUTph63rOGV0kbHuGwNFyCW/08qGAMvpoz7PLacF46uhh+
+0yP8BFr8O2QXjG9/wZ7Hn3LTMe95G5ArS1sMwgfwxRjwE7e+rSe3BebOWo2NtfpV
+/SJuh27lKsUy75JyTQxjHw4SAtMVdsjTVeyo7DMVScU6G4KY4jY=
+=vT5p
 -----END PGP SIGNATURE-----

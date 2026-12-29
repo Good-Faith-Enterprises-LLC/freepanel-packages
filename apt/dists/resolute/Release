@@ -2,12 +2,12 @@ Origin: freePanel
 Label: freePanel
 Suite: resolute
 Codename: resolute
-Date: Tue, 08 Dec 2026 19:40:44 UTC
+Date: Tue, 29 Dec 2026 20:08:25 UTC
 Architectures: amd64
 Components: main
 Description: freePanel packages for Ubuntu 26.04
 Acquire-By-Hash: no
 SHA256:
- 163a1cbec2163710710288c1798f8fa38189f0e91db65d57f6fc77553edfcf0e 111992 main/binary-amd64/Packages
- a28f73e4697086645f16e74e860dce1f4a3aec37acd5c66c979e72722cc3997e 27363 main/binary-amd64/Packages.gz
+ 48a954448c52b650807c9ae421cc2db781cebe4f4a089602251282ff3bd40bf1 132544 main/binary-amd64/Packages
+ 5719f2f9e9e05126fe7a4580bdb6454dc383d04e566eef492d6d0701375c234d 31972 main/binary-amd64/Packages.gz
  d3b68d33a28585b0c280bd2dfe2e8b0ca5dc59fe78256b4b77e0c29604330ad1 89 main/binary-amd64/Release
